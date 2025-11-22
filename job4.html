@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>影像与文学讨论夜</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background: linear-gradient(135deg, #f6ede3, #fdf7f1);
+            color: #3b3025;
+            text-align: center;
+        }
+
+        .page {
+            display: inline-block;
+            background-color: #FFECD6; /* 晨光杏色（学号末位8专属） */
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+        }
+
+        /* 并集选择器 */
+        h1, h2, h3, h4, h5, h6 {
+            color: #5b4636;
+            letter-spacing: 1px;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        /* ID选择器：强调重要提示 */
+        p#intro {
+            font-size: 140%;
+            font-weight: bold;
+            color: #c8493b;
+        }
+
+        .intro-text {
+            line-height: 1.7;
+            letter-spacing: 0.5px;
+        }
+
+        table {
+            width: 100%;
+            background-color: #fdf4e5;
+            font-size: 90%;
+        }
+
+        th {
+            background-color: #f2ddc2;
+            font-weight: bold;
+            text-align: left;
+            line-height: 2.2;
+        }
+
+        td {
+            line-height: 2.0;
+        }
+
+        /* 后代选择器：div表格中的链接 */
+        div table a {
+            font-weight: bold;
+            font-size: 110%;
+            color: #8b3b30;
+        }
+
+        /* 链接伪类 */
+        a:link {
+            color: #b6553b;
+            text-decoration: none;
+        }
+
+        a:visited {
+            color: #7a7b52;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #e36a4c;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: #3c4f9f;
+            text-decoration: underline;
+        }
+
+        /* 带类名的链接 */
+        a.red:link {
+            color: #e25b3d;
+        }
+
+         a.red:active {
+                    color: #3046a1;
+        }
+		
+        a.blue:link {
+            color: #4b7f60;
+        }
+
+        a.blue:active {
+                    color: #a53aa4;
+        }
+		
+        /* 伪元素 */
+        p::first-letter {
+            font-size: 180%;
+            color: #c45b3f;
+        }
+
+        div::first-line {
+            color: #b04832;
+            font-weight: bold;
+        }
+
+        .notice {
+            font-size: 90%;
+            line-height: 1.6;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, rgba(91,70,54,0), rgba(91,70,54,0.6), rgba(91,70,54,0));
+        }
+		
+		.big-char {
+		            font-size: 150%;
+		            font-weight: bold;
+		        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <!-- 顶部标题区 -->
+    <h1 class="center">影像与文学讨论夜 · Film & Literature Talk</h1>
+
+    <div class="divider"></div><br>
+
+    <!-- 活动介绍区（提具体作品，至少一段） -->
+    <div>
+        <h2 id="intro" class="center">活动介绍</h2>
+        <p class="intro-text">
+            影像与文学是彼此的镜子，一部好电影往往源自经典文学作品，而文字也能为影像赋予更深的灵魂。本次活动我们将聚焦《千与千寻》这部动画电影，探讨其背后蕴含的成长与救赎主题，同时分享相关文学作品中的相似内核。
+        </p>
+        <p class="intro-text">
+            无论你是电影爱好者，还是文学发烧友，都可以带着自己的见解而来。活动现场会有主题分享、自由讨论等环节，让大家在交流中碰撞思想火花。
+        </p>
+        <p id="intro">
+            重要提示：活动需提前报名，到场需携带相关电影观后感或文学作品摘抄，便于交流分享！
+        </p>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- 活动报名表格区（5行以上，含讨论主题列） -->
+    <div>
+        <h3 class="center">报名信息表</h3>
+        <table>
+            <tr>
+                <<th>编号</th>
+                <<th>姓名</th>
+                <<th>联系方式</th>
+                <<th>讨论主题</th>
+                <<th>报名状态</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td><a href="#">李明</a></td>
+                <td>138****1234</td>
+                <td>《千与千寻》中的孤独与陪伴</td>
+                <td>已确认</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td><a href="#">张晓</a></td>
+                <td>139****5678</td>
+                <td>文学作品与电影改编的差异</td>
+                <td>已确认</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td><a href="#">王浩</a></td>
+                <td>137****9012</td>
+                <td>《The Little Prince》的影像化可能</td>
+                <td>待确认</td>
+            </tr>
+            <tr>
+                <td>04</td>
+                <td><a href="#">陈雨</a></td>
+                <td>136****3456</td>
+                <td>动画电影中的文学隐喻</td>
+                <td>已确认</td>
+            </tr>
+            <tr>
+                <td>05</td>
+                <td><a href="#">赵阳</a></td>
+                <td>135****7890</td>
+                <td>《千与千寻》与传统神话的关联</td>
+                <td>候补</td>
+            </tr>
+        </table>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- 页面链接区 -->
+    <div class="center">
+        <div>
+            <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html"><span class="big-char">查</span>看往期活动照片</a><br>
+            <a class="blue" href="http://127.0.0.1:8848/20251108job3/job3.html">在线咨询活动详情</a>
+        </div>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- 底部公告区 -->
+    <div class="notice">
+        活动时间：本周六晚19:00-21:00<br>
+        活动地点：泉城路123号文化大厦5楼会议室<br>
+        温馨提示：现场提供免费饮用水，建议提前10分钟到场签到，请勿迟到！
+    </div>
+
+    <br>
+</div>
+</body>
+</html>
